@@ -12,6 +12,14 @@ A Flutter app that fetches users from a REST API and shows them in a list, built
 
 ---
 
+## Screenshots
+
+| Success | Error (5th call) | Loading |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/success.png" width="250" alt="List of users with name, email, phone and website"> | <img src="docs/screenshots/error.png" width="250" alt="Error message with a Retry button"> | <img src="docs/screenshots/loading.png" width="250" alt="Centred loading spinner"> |
+
+---
+
 ## Tech stack
 
 | Concern            | Package                              |
