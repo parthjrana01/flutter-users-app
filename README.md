@@ -38,8 +38,8 @@ Try it without building. Get an APK from the [latest release](https://github.com
 
 | APK | Size | Use it for |
 | --- | --- | --- |
-| **[users-app-arm64.apk](https://github.com/parthjrana01/flutter-users-app/releases/latest/download/users-app-arm64.apk)** | ~15 MB | Almost any Android phone from the last ~8 years (64-bit ARM). **Recommended.** |
-| [users-app.apk](https://github.com/parthjrana01/flutter-users-app/releases/latest/download/users-app.apk) | ~44 MB | Universal: also runs on old 32-bit phones and x86_64 emulators. |
+| **[app-arm64-v8a-release.apk](https://github.com/parthjrana01/flutter-users-app/releases/latest/download/app-arm64-v8a-release.apk)** | ~15 MB | Almost any Android phone from the last ~8 years (64-bit ARM). **Recommended.** |
+| [app-release.apk](https://github.com/parthjrana01/flutter-users-app/releases/latest/download/app-release.apk) | ~44 MB | Universal: also runs on old 32-bit phones and x86_64 emulators. |
 
 To install it, open the file on an Android phone and allow "Install unknown apps" when asked. It's a release build signed with a debug key, which is fine for testing but isn't meant for the Play Store.
 
