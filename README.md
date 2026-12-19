@@ -32,6 +32,14 @@ A Flutter app that fetches users from a REST API and shows them in a list, built
 
 ---
 
+## Download
+
+Try it without building: **[⬇️ Download the Android APK](https://github.com/parthjrana01/flutter-users-app/releases/latest/download/users-app.apk)**. All versions are on the [Releases](https://github.com/parthjrana01/flutter-users-app/releases) page.
+
+To install it, open the file on an Android phone and allow "Install unknown apps" when asked. It's a release build signed with a debug key, which is fine for testing but isn't meant for the Play Store.
+
+---
+
 ## Getting started
 
 ### Prerequisites
